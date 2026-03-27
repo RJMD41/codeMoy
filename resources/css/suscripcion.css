@@ -1,0 +1,130 @@
+:root {
+    --color-fondo: #0c0a09;
+    --color-negro: #000000;
+    --color-card: #1c1c1c;
+    --color-verde: #00ff88;
+    --color-verde-hover: #00cc6a;
+    --color-texto: #ffffff;
+    --color-secundario: #aaaaaa;
+}
+
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: rgb(12, 10, 9);
+}
+
+.suscripcion-container {
+    padding: 40px 0;
+}
+
+/* ===== NAV ===== */
+nav {
+    background-color: var(--color-negro);
+    padding: 18px;
+    text-align: center;
+    border-bottom: 2px solid var(--color-verde);
+}
+
+nav a {
+    color: var(--color-verde);
+    margin: 0 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--color-verde-hover);
+    text-shadow: 0 0 8px var(--color-verde);
+}
+
+.titulo {
+
+    text-align: center;
+    margin-bottom: 30px;
+    color:#00ff88;
+}
+
+.grid-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.card-form {
+    background-color: #1c1c1c;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.campo {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold;
+    color: #F8FAFC;
+    margin-bottom: 5px;
+}
+
+input, select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.fila {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-pagar {
+    background-color: #00ff88;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.btn-pagar {
+    background-color: #00ff88;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-pagar:hover {
+    background-color: #32A192;
+}
+h2, h3{
+    color:#00ff88;
+}
+.card{
+     background: #1c1c1c;
+}
+.card-header{
+    color: #00ff88;
+    text-align: center;
+}
+.btns{
+    background-color: #00ff88;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.btn-link{
+    color: #00ff88;
+}
